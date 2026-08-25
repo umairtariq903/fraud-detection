@@ -13,7 +13,6 @@ import hashlib
 import json
 
 
-base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="fraud detection api", description="This is a complete fraud detection machine learning Api")
 app.include_router(auth_router)
